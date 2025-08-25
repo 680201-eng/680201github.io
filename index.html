@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จองโรงแรม</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+        h1 {
+            color: #004080;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 20px;
+            background-color: #004080;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>แบบฟอร์มจองโรงแรม</h1>
+
+    <form action="thankyou.html" method="post">
+        <label for="name">ชื่อ-นามสกุล:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">อีเมล:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="checkin">วันที่เช็คอิน:</label>
+        <input type="date" id="checkin" name="checkin" required>
+
+        <label for="checkout">วันที่เช็คเอาต์:</label>
+        <input type="date" id="checkout" name="checkout" required>
+
+        <label for="guests">จำนวนผู้เข้าพัก:</label>
+        <select id="guests" name="guests">
+            <option value="1">1 คน</option>
+            <option value="2">2 คน</option>
+            <option value="3">3 คน</option>
+            <option value="4">4 คน</option>
+        </select>
+
+        <label for="roomtype">ประเภทห้องพัก:</label>
+        <select id="roomtype" name="roomtype">
+            <option value="standard">Standard</option>
+            <option value="deluxe">Deluxe</option>
+            <option value="suite">Suite</option>
+        </select>
+
+        <button type="submit">จองเลย</button>
+    </form>
+
+</body>
+</html>
